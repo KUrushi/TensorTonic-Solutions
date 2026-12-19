@@ -5,17 +5,18 @@ def matrix_normalization(matrix: list, axis=None, norm_type: str = "l2") -> np.n
     Returns a NumPy array with the same shape as matrix.
     """
     # Write code here
+    arr = np.asarray(matrix, dtype=np.float64)
+
+    
     match norm_type:
         case "l1":
-            ord = 1
+            norm = np.abs(arr).sum(axis=axis, keepdims=True)
         case "l2":
-            
-            ord = "fro"  if axis is None else 2
+            norm = np.sqrt(np.power(arr, 2).sum(axis=axis, keepdims=True))    
         case "max":
-            ord = np.inf
+            norm = np.abs(arr).max(axis=axis,keepdims=True)
         case _:
             raise ValueError(f"未実装のnorm_typeです: {norm_type=}")
-    matrix = np.asarray(matrix)
-    norm = np.linalg.norm(matrix, axis=axis, ord=ord, keepdims=True)
-    return np.divide(matrix, np.where(norm==0, 1, norm))
+    out = np.zeros_like(arr)
+    return np.divide(arr, norm, out=out, where=norm!=0)
             
