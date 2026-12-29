@@ -8,7 +8,6 @@ def vgg_classifier(features: torch.Tensor, W1: torch.Tensor, b1: torch.Tensor,
     """
     
     v = torch.flatten(features,start_dim=1)
-    print(f"{v=}\n{v.shape}")
     h1 = torch.nn.functional.relu(torch.matmul(v, W1) + b1)
     h2 = torch.nn.functional.relu(torch.matmul(h1, W2) + b2)
     logits = torch.matmul(h2, W3) + b3
