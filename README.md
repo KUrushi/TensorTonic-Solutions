@@ -190,6 +190,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [VAE Encoder](https://www.tensortonic.com/research/vae/vae-encoder?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a variational autoencoder encoder that maps inputs to separate latent mean and log-variance vectors. |
 | [KL Divergence Loss](https://www.tensortonic.com/research/vae/vae-kl-divergence?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the VAE KL-divergence term between a diagonal Gaussian posterior and the standard normal prior. |
 | [Reparameterization Trick](https://www.tensortonic.com/research/vae/vae-reparameterization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the VAE reparameterization trick by sampling latent vectors from the predicted mean and log variance. |
+| [VGG Classifier Head](https://www.tensortonic.com/research/vgg/vgg-classifier?utm_source=github&utm_medium=community&utm_campaign=solutions) | Build the VGG classifier by flattening spatial features and applying two ReLU hidden layers plus a logits projection. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/kurushi?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
